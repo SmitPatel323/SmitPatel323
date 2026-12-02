@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="profile.jpg" alt="Smit Patel" width="180" style="border-radius:50%; border:4px solid #f0561d;" />
-</p>
+</p> -->
 
 <h1 align="center">Hi 👋, I'm Smit Patel</h1>
 <h3 align="center">"4th Year Tech Enthusiast | Exploring New Skills & Building Cool Stuff"</h3>

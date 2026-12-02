@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **ANY OF MY SKILLS**
 
-- 📫 How to reach me **temp25873@gmail.com**
+- 📫 How to reach me **smitpatel3413@gmail.com**
 
 - ⚡ Fun fact "**I overthink, but it fuels my problem-solving!**"
 
